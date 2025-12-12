@@ -19,7 +19,7 @@ public class UserRepository {
     public User getById(Long id) {
         return data.getListUsers()
                 .stream()
-                .filter(m -> m.getId().equals(id)).toList().getFirst();
+                .filter(m -> m.getId().equals(id)).findFirst().orElse(null);
     }
 
     public void addUser(User user) {

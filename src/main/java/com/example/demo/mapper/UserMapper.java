@@ -20,5 +20,6 @@ public interface UserMapper {
     User toUser(UserDTOid userDTOid);
 
     List<UserDTOid> toListUserDTOid (List<User> list);
+    List<User> toListUser (List<UserDTOid> userDTOids);
 
 }
